@@ -66,6 +66,21 @@
         color: #d32f2f;
       }
 
+      .botaoPrincipal {
+        display: inline-block;
+        background-color: #d32f2f;
+        color: #ffffff;
+        padding: 0.8rem 1.5rem;
+        border-radius: 6px;
+        font-weight: bold;
+        margin-top: 1rem;
+        transition: background-color 0.3s ease;
+      }
+
+      .botaoPrincipal:hover {
+        background-color: #b71b1b;
+        color: #ffffff;
+      }
       </style>
   </head>
   <body>
@@ -94,19 +109,21 @@
         </ul>
       </nav>
     </header>
-
+    
     <!--Conteúdo Principal-->
     <main>
-      <section id="hero">
-        <h2>O som da sua vida começa aqui</h2>
-        <p>Encontre as melhores marcas de violinos, trompetes ou violões</p>
+      <!--Seção Hero-->
+      <section id="hero" class="secaoHero" style="background-color: #eceff1;text-align: center; padding: 5rem 2rem; border-bottom: 4px solid #d32f2f; border-top: 4px solid #d32f2f;">
+        <h2 style="font-size: 3rem; color: #1a1a1a;">O som da sua vida começa aqui</h2>
+        <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto 2rem auto;">Encontre as melhores marcas de violinos, trompetes ou violões</p>
         <img
           src="https://rollingstone.com.br/wp-content/uploads/2023/06/kiss-monsters-of-rock-brasil-line-up-foto-getty-images_u5184646475.jpg"
           alt="Banda de Rock num show usando os instrumentos musicais do Compasso Musical"
           width="450"
+          style="border-radius: 12px; box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);"
         />
         <br /><br />
-        <a href="">Ver nossas ofertas</a>
+        <a href="#" class="botaoPrincipal">Ver nossas ofertas</a>
       </section>
 
       <!--Seção Sobre-->
