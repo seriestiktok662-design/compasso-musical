@@ -116,6 +116,21 @@
       .nomeInstrumento {
         color: #333333;
       }
+
+      .rodape {
+        background-color: #1a1a1a;
+        color: #ffffff;
+        padding: 3rem 5%;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 2rem;
+      }
+
+      .rodape h2, 
+      .rodape h3 {
+        color: #ffffff;
+      }
       </style>
   </head>
   <body>
@@ -291,78 +306,81 @@
     </main>
 
     <!--Rodapé do Site-->
-    <footer>
-      <div>
-        <h2>Compasso Musical</h2>
+    <footer id="footer" class="rodape">
+      <div style="flex: 1; min-width: 250px;">
+        <h2 class="titulo">Compasso Musical</h2>
         <p>Desde de 2026 conectando pessoas através da música.</p>
       </div>
 
-      <nav>
-        <h3>Mapa do Site</h3>
-        <ul>
+      <nav style="flex: 1; min-width: 150px;">
+        <h3 style="border-bottom: 2px solid #d32f2f; padding-bottom: 0.5rem; display: inline-block;">Mapa do Site</h3>
+        <ul style="margin-top: 1rem; line-height: 2;">
           <li>
-            <a href="#hero">Início</a>
+            <a href="#hero" class="linkNav">Início</a>
           </li>
           <li>
-            <a href="#sobre">Sobre</a>
+            <a href="#sobre"class="linkNav">Sobre</a>
           </li>
           <li>
-            <a href="#instrumentos">Instrumentos</a>
+            <a href="#instrumentos" class="linkNav">Instrumentos</a>
           </li>
           <li>
-            <a href="#depoimentos">Depoimentos</a>
+            <a href="#depoimentos" class="linkNav">Depoimentos</a>
           </li>
           <li>
-            <a href="">Contato</a>
-          </li>
-        </ul>
-      </nav>
-
-      <nav>
-        <h3>Informações</h3>
-        <ul>
-          <li>
-            <a href="">Termos de Uso</a>
-          </li>
-          <li>
-            <a href="">Política de Privacidade</a>
-          </li>
-          <li>
-            <a href="">Trocas e Devoluções</a>
+            <a href="#contatos" class="linkNav">Contato</a>
           </li>
         </ul>
       </nav>
 
-      <div>
-        <h3>Siga-nos</h3>
-        <div>
+      <nav style="flex: 1; min-width: 150px;">
+        <h3 style="border-bottom: 2px solid #d32f2f; padding-bottom: 0.5rem; display: inline-block;">Informações</h3>
+        <ul style="margin-top: 1rem; line-height: 2;">
+          <li>
+            <a href="#"class="linkNav">Termos de Uso</a>
+          </li>
+          <li>
+            <a href="#" class="linkNav">Política de Privacidade</a>
+          </li>
+          <li>
+            <a href="#" class="linkNav">Trocas e Devoluções</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div style="flex: 1; min-width: 250px;">
+        <h3 style="border-bottom: 2px solid #d32f2f; padding-bottom: 0.5rem; display: inline-block;">Siga-nos</h3>
+        <div style="display: flex; gap: 20px;">
           <a href="">
-            <img src="Instagram.png" alt="Instagram" />
+            <img src="Instagram.png" alt="Instagram" width="30"/>
           </a>
           <a href="">
-            <img src="Facebook.png" alt="Facebook" />
+            <img src="Facebook.png" alt="Facebook" width="30"/>
           </a>
           <a href="">
-            <img src="Youtube.png" alt="Youtube" />
+            <img src="Youtube.png" alt="Youtube" width="30"/>
           </a>
         </div>
       </div>
 
-      <div>
-        <h3>Newsletter</h3>
-        <p>Receba promoções exclusivas no seu e-mail</p>
-        <form action="">
+      <div style="flex: 1; min-width: 250px;">
+        <h3 style="border-bottom: 2px solid #d32f2f; padding-bottom: 0.5rem; display: inline-block;">Newsletter</h3>
+        <p style="margin-top: 1rem;">
+          Receba promoções exclusivas no seu e-mail
+        </p>
+        <form action="" style="display: flex; margin-top: 1rem;">
           <input
             type="email"
             name="email"
             id="email"
             placeholder="Digite seu e-mail"
+            style="margin-top: 0; border-radius: 4px 0 0 4px; padding: 0.8rem; outline: none; width: 70%;"
           />
-          <button type="submit">Assinar</button>
+          <button type="submit" class="botaoPrincipal" style="margin-top: 0; border-radius: 0 4px 4px 0; border: none; cursor: pointer;">Assinar</button>
         </form>
       </div>
 
-      <div>
+      <div style="width: 100%; text-align: center; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid #333333;">
         <p>
           Copyright &copy; 2026 Compasso Musical - Todos os direitos reservados.
           Site desenvolvido por Davi Fonseca
